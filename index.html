@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hadith za Mehmet — maandishi, mawazo na ujumbe wa mwandishi.">
+<title>Hadith za Mehmet</title>
+<style>
+:root{--green:#145c4b;--green2:#0e4438;--cream:#f6f3ec;--ink:#202923;--muted:#68736c;--line:#e4e7e1;--gold:#c79b52}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+header{background:var(--green2);color:white;padding:18px max(5vw,20px);display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.brand{font-size:1.35rem;font-weight:800;letter-spacing:.2px}.brand small{display:block;font-size:.72rem;font-weight:400;color:#d2e4dc;letter-spacing:1.4px}
+nav{display:flex;gap:10px;flex-wrap:wrap}button,.btn{border:0;border-radius:9px;padding:10px 15px;background:var(--green);color:white;font-weight:650;cursor:pointer;text-decoration:none;font-size:.93rem}
+button:hover,.btn:hover{filter:brightness(1.08)}.light{background:white;color:var(--green2)}.outline{background:transparent;border:1px solid #cbd8d1;color:white}.gold{background:var(--gold);color:#1d211d}.danger{background:#a33e3e}.mutedbtn{background:#e9eee9;color:var(--ink)}
+.hero{padding:64px max(5vw,20px) 54px;background:linear-gradient(120deg,#e6eee8,#f8f5ed);border-bottom:1px solid var(--line)}
+.hero-inner{max-width:1050px;margin:auto}.eyebrow{color:var(--green);font-weight:750;text-transform:uppercase;letter-spacing:2px;font-size:.76rem}
+h1{font-size:clamp(2.2rem,6vw,4.3rem);line-height:1.08;margin:12px 0 16px;max-width:760px;letter-spacing:-1.5px}
+.hero p{max-width:680px;color:#53635a;font-size:1.08rem}.notice{margin-top:25px;padding:13px 16px;border-left:4px solid var(--gold);background:#fffdf8;max-width:850px;color:#53594f;font-size:.9rem}
+main{max-width:1050px;margin:34px auto;padding:0 20px 70px}.toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:22px}
+input,textarea,select{width:100%;padding:12px 13px;border:1px solid #d7ded8;border-radius:9px;background:white;font:inherit;color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid #b5d0c2;border-color:var(--green)}
+.search{max-width:340px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters button{background:#e7ece7;color:#35483e}.filters button.active{background:var(--green);color:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:17px}
+.card{background:white;border:1px solid var(--line);border-radius:14px;padding:21px;box-shadow:0 5px 20px #1b34200a;display:flex;flex-direction:column;min-height:220px}
+.tag{font-size:.72rem;font-weight:750;letter-spacing:1px;color:var(--green);text-transform:uppercase}
+.card h3{margin:8px 0;font-size:1.22rem;line-height:1.3}.card p{color:#5c665f;white-space:pre-wrap;margin:5px 0 18px;flex:1}
+.card-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.price{font-size:.82rem;color:#886328;font-weight:700}
+.locked{background:#f8f7f2;border:1px dashed #d9c79f}.empty{padding:45px 15px;text-align:center;color:var(--muted);background:white;border-radius:14px}
+footer{background:#102f28;color:#dce9e2;padding:28px 20px;text-align:center;font-size:.88rem}
+.modal{display:none;position:fixed;inset:0;background:#101b18a8;z-index:10;overflow:auto;padding:22px}.modal.show{display:block}
+.panel{max-width:760px;margin:30px auto;background:var(--cream);border-radius:16px;padding:24px;box-shadow:0 15px 60px #0003}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.panel h2{margin:0 0 15px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{margin:12px 0}.field label{display:block;font-weight:700;font-size:.88rem;margin-bottom:6px}.full{grid-column:1/-1}.admin-list{margin-top:22px}.admin-row{background:white;border:1px solid var(--line);border-radius:10px;padding:12px;margin:9px 0;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.small{font-size:.82rem;color:var(--muted)}.actions{display:flex;gap:7px;flex-wrap:wrap}.hidden{display:none!important}
+.reader{max-width:720px}.reader-body{white-space:pre-wrap;font-size:1.06rem}
+@media(max-width:600px){header{align-items:flex-start}.hero{padding-top:44px}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.panel{padding:18px;margin:5px auto}.search{max-width:none}}
+@media print{header,footer,.no-print,.notice{display:none!important}body{background:white}.modal{position:static;display:block!important;background:white;padding:0}.panel{box-shadow:none;margin:0;max-width:none}.reader{display:block!important}}
+</style></head>
+<body>
+<header>
+ <div class="brand">Hadith za Mehmet<small>MAANDISHI • MAWAZO • UJUMBE</small></div>
+ <nav><button class="light" onclick="scrollToLibrary()">Soma maandishi</button><button class="outline" onclick="openAdmin()">Admin</button></nav>
+</header>
+<section class="hero"><div class="hero-inner">
+ <div class="eyebrow">Karibu kwenye maktaba</div>
+ <h1>Maneno yenye maana. Mawazo ya kugusa maisha.</h1>
+ <p>Sehemu ya kuhifadhi na kushiriki maandishi ya kujitungia ya Mehmet. Soma, tafakari na mshirikishe mwingine ujumbe unaokuvutia.</p>
+ <div class="notice"><b>Taarifa muhimu:</b> Maandishi yote hapa ni ya kujitungia na mwandishi mwenyewe. Si Hadith za Mtume Muhammad (SAW), wala si nukuu za vitabu vya dini.</div>
+</div></section>
+<main id="library">
+ <div class="toolbar"><div><h2 style="margin:0">Maktaba ya maandishi</h2><div class="small">Chagua maandishi na uyasome.</div></div>
+ <input id="search" class="search" placeholder="Tafuta kichwa au neno..." oninput="render()"></div>
+ <div class="toolbar"><div class="filters"><button class="active" data-filter="all" onclick="setFilter('all',this)">Yote</button><button data-filter="free" onclick="setFilter('free',this)">Bure</button><button data-filter="paid" onclick="setFilter('paid',this)">Ya kulipia</button></div></div>
+ <div id="posts" class="grid"></div>
+</main>
+<footer>© <span id="year"></span> Hadith za Mehmet · Maandishi ya kujitungia ya mwandishi.</footer>
+
+<div class="modal" id="adminModal"><div class="panel">
+ <div class="panel-head"><h2>Sehemu ya Admin</h2><button class="mutedbtn" onclick="closeModal('adminModal')">Funga</button></div>
+ <div id="loginArea"><p class="small">Ingia kusimamia maandishi yako.</p><div class="field"><label>Nywila ya Admin</label><input type="password" id="adminPass" placeholder="Weka nywila"></div><button onclick="login()">Ingia</button><p class="small">Demo ya kujaribu: nywila ya mwanzo ni <b>Mehmet123!</b>. Badili kabla ya kuweka tovuti mtandaoni.</p></div>
+ <div id="dashboard" class="hidden">
+  <div class="toolbar"><div><b>Dashibodi</b><div class="small">Ongeza, hariri au futa maandishi.</div></div><div class="actions"><button onclick="newPost()">+ Andika maandishi</button><button class="mutedbtn" onclick="exportData()">Hifadhi nakala</button><button class="mutedbtn" onclick="document.getElementById('importFile').click()">Rejesha nakala</button><input id="importFile" class="hidden" type="file" accept="application/json" onchange="importData(event)"><button class="danger" onclick="logout()">Toka</button></div></div>
+  <div id="editor" class="hidden">
+   <hr><h3 id="editorTitle">Andika maandishi mapya</h3>
+   <div class="formgrid">
+    <div class="field full"><label>Kichwa</label><input id="postTitle" placeholder="Andika kichwa cha maandishi"></div>
+    <div class="field full"><label>Maandishi</label><textarea id="postBody" rows="8" placeholder="Andika ujumbe wako hapa..."></textarea></div>
+    <div class="field"><label>Aina ya chapisho</label><select id="postType"><option value="free">Bure</option><option value="paid">Ya kulipia (imefungwa)</option></select></div>
+    <div class="field"><label>Bei (TSh) — kwa chapisho la kulipia</label><input id="postPrice" type="number" min="0" placeholder="Mfano 2000"></div>
+   </div>
+   <div class="actions"><button onclick="savePost()">Hifadhi na chapisha</button><button class="mutedbtn" onclick="cancelEdit()">Ghairi</button></div>
+  </div>
+  <div class="admin-list"><h3>Maandishi yaliyopo</h3><div id="adminPosts"></div></div>
+  <div class="notice"><b>Usalama:</b> Hii ni toleo la majaribio linalohifadhi data kwenye kifaa hiki (browser). Ingia ya hapa si ulinzi salama wa tovuti ya umma. Kabla ya kuchapisha hadharani, admin, database, malipo na ulinzi wa maudhui vinahitaji kuwekwa kwenye seva salama.</div>
+ </div>
+</div></div>
+
+<div class="modal" id="readerModal"><div class="panel reader">
+ <div class="panel-head"><div class="tag">Hadith za Mehmet · Maandishi ya mwandishi</div><button class="mutedbtn no-print" onclick="closeModal('readerModal')">Funga</button></div>
+ <h2 id="readerTitle"></h2><div id="readerBody" class="reader-body"></div><p id="readerPay" class="small"></p>
+ <div class="actions no-print" style="margin-top:22px"><button onclick="shareCurrent()">Shiriki Facebook</button><button class="mutedbtn" onclick="downloadCurrentPDF()">Hifadhi kama PDF</button></div>
+</div></div>
+<script>
+const KEY='hadith_mehmet_posts_v1'; let posts=JSON.parse(localStorage.getItem(KEY)||'[]'), filter='all', editing=null, current=null, logged=false;
+document.getElementById('year').textContent=new Date().getFullYear();
+function save(){localStorage.setItem(KEY,JSON.stringify(posts))}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+ const q=document.getElementById('search').value.toLowerCase();
+ let arr=posts.filter(p=>(filter==='all'||p.type===filter)&&(`${p.title} ${p.body}`).toLowerCase().includes(q));
+ const el=document.getElementById('posts');
+ if(!arr.length){el.innerHTML='<div class="empty" style="grid-column:1/-1">Bado hakuna maandishi hapa. Ingia Admin kuongeza maandishi yako.</div>';return}
+ el.innerHTML=arr.map(p=>`<article class="card ${p.type==='paid'?'locked':''}"><div class="tag">${p.type==='paid'?'Maandishi maalumu':'Maandishi ya bure'}</div><h3>${esc(p.title)}</h3><p>${p.type==='paid'?'Maandishi haya yamefungwa. Fungua kwa maelekezo ya mwandishi.':esc(p.body.slice(0,170))+(p.body.length>170?'…':'')}</p><div class="card-foot">${p.type==='paid'?`<span class="price">${Number(p.price||0).toLocaleString('en-US')} TSh · Yamefungwa</span>`:'<span class="small">Yanasomwa bure</span>'}<button onclick="openPost('${p.id}')">${p.type==='paid'?'Maelezo':'Soma zaidi'}</button></div></article>`).join('');
+}
+function setFilter(f,b){filter=f;document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');render()}
+function scrollToLibrary(){document.getElementById('library').scrollIntoView({behavior:'smooth'})}
+function openAdmin(){document.getElementById('adminModal').classList.add('show');if(logged)showDashboard()}
+function closeModal(id){document.getElementById(id).classList.remove('show')}
+function login(){if(document.getElementById('adminPass').value==='Mehmet123!'){logged=true;showDashboard()}else alert('Nywila si sahihi.')}
+function showDashboard(){document.getElementById('loginArea').classList.add('hidden');document.getElementById('dashboard').classList.remove('hidden');renderAdmin()}
+function logout(){logged=false;document.getElementById('dashboard').classList.add('hidden');document.getElementById('loginArea').classList.remove('hidden');document.getElementById('adminPass').value=''}
+function newPost(){editing=null;document.getElementById('editorTitle').textContent='Andika maandishi mapya';['postTitle','postBody','postPrice'].forEach(x=>document.getElementById(x).value='');document.getElementById('postType').value='free';document.getElementById('editor').classList.remove('hidden')}
+function editPost(id){let p=posts.find(x=>x.id===id);if(!p)return;editing=id;document.getElementById('editorTitle').textContent='Hariri maandishi';document.getElementById('postTitle').value=p.title;document.getElementById('postBody').value=p.body;document.getElementById('postType').value=p.type;document.getElementById('postPrice').value=p.price||'';document.getElementById('editor').classList.remove('hidden')}
+function cancelEdit(){document.getElementById('editor').classList.add('hidden')}
+function savePost(){let title=document.getElementById('postTitle').value.trim(),body=document.getElementById('postBody').value.trim(),type=document.getElementById('postType').value,price=Number(document.getElementById('postPrice').value||0);if(!title||!body){alert('Jaza kichwa na maandishi.');return}if(type==='paid'&&price<=0){alert('Weka bei iliyo sahihi kwa maandishi ya kulipia.');return}
+ if(editing){let p=posts.find(x=>x.id===editing);Object.assign(p,{title,body,type,price})}else posts.unshift({id:Date.now().toString(),title,body,type,price});
+ save();cancelEdit();render();renderAdmin()}
+function renderAdmin(){document.getElementById('adminPosts').innerHTML=posts.length?posts.map(p=>`<div class="admin-row"><div><b>${esc(p.title)}</b><div class="small">${p.type==='paid'?'Yamefungwa · '+Number(p.price).toLocaleString('en-US')+' TSh':'Bure'}</div></div><div class="actions"><button class="mutedbtn" onclick="editPost('${p.id}')">Hariri</button><button class="danger" onclick="deletePost('${p.id}')">Futa</button></div></div>`).join(''):'<p class="small">Bado hujaongeza maandishi.</p>'}
+function deletePost(id){if(confirm('Una uhakika unataka kufuta maandishi haya?')){posts=posts.filter(p=>p.id!==id);save();render();renderAdmin()}}
+function openPost(id){let p=posts.find(x=>x.id===id);if(!p)return;current=p;document.getElementById('readerTitle').textContent=p.title;document.getElementById('readerBody').textContent=p.type==='paid'?'Maandishi haya yamefungwa na mwandishi. Kwa sasa wasiliana na mwandishi kwa maelekezo ya kupata nakala.':p.body;document.getElementById('readerPay').textContent=p.type==='paid'?`Bei: ${Number(p.price).toLocaleString('en-US')} TSh · Mfumo wa malipo ya mtandaoni bado haujaunganishwa.`:'Maandishi ya kujitungia ya Mehmet.';document.getElementById('readerModal').classList.add('show')}
+function shareCurrent(){let url=location.href;let share='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url);window.open(share,'_blank','noopener')}
+function downloadCurrentPDF(){if(!current)return;let w=window.open('','_blank');w.document.write(`<html><head><title>${esc(current.title)}</title><style>body{font-family:Georgia,serif;max-width:760px;margin:60px auto;line-height:1.8;padding:20px;color:#222}h1{color:#145c4b}.note{color:#666;font-size:12px;border-top:1px solid #ccc;padding-top:10px}</style></head><body><h1>${esc(current.title)}</h1><p>${esc(current.body).replace(/\n/g,'<br>')}</p><p class="note">Hadith za Mehmet — maandishi ya kujitungia ya mwandishi.</p><script>window.onload=()=>window.print()<\/script></body></html>`);w.document.close()}
+function exportData(){let blob=new Blob([JSON.stringify(posts,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='hadith-za-mehmet-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let data=JSON.parse(r.result);if(!Array.isArray(data))throw 0;posts=data;save();render();renderAdmin();alert('Nakala imerejeshwa.')}catch{alert('Faili si sahihi.')}};r.readAsText(f);e.target.value=''}
+render();
+</script></body></html>
